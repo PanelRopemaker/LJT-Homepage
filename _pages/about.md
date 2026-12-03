@@ -51,8 +51,8 @@ I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University o
 - Machine Learning
 - LLM Reasoning
 - Reinforcement Learning
-- Vision-Language Models
-- LLM Interpretability
+- Hallucination in Vision-Language Models (VLM)
+- LLM Truthfulness and Interpretability
 
 ## Contact
 

@@ -33,8 +33,8 @@ Skills
 * Machine Learning
 * LLM Reasoning
 * Reinforcement Learning
-* Vision-Language Models
-* LLM Interpretability
+* Hallucination in Vision-Language Models (VLM)
+* LLM Truthfulness and Interpretability
 
 Publications
 ======
